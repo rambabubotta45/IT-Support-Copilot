@@ -1,4 +1,6 @@
 # Byte-compiled / optimized / DLL files
+.env
+.venv/
 __pycache__/
 *.py[codz]
 *$py.class
@@ -216,3 +218,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
